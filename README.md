@@ -1,6 +1,6 @@
 # k-vision-matching
 
-K1787 · 特征对应匹配 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1787 · 特征对应匹配 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 二进制描述子汉明距离最近邻对应匹配器，支持距离上限与 Lowe 比率检验过滤歧义匹配。
 
@@ -11,7 +11,7 @@ K1787 · 特征对应匹配 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import vision_matching;`：
 
 ```sh
-k add kense-labs/k-vision-matching --version "^0.1.0"
+k add kense-labs/k-vision-matching --version "^0.1.1"
 k lock
 k audit
 ```
