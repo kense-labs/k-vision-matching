@@ -1,4 +1,4 @@
-namespace core;
+namespace vision_matching_core;
 
 import std;
 

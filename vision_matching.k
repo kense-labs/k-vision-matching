@@ -1,7 +1,7 @@
 namespace vision_matching;
 
 import std;
-import .internal.core;
+import .internal.vision_matching_core;
 
 struct MatchResult {
     ok:        bool = false,
@@ -23,7 +23,7 @@ fn match_pairs(query_desc: i64, gallery: const i64[:], max_dist: i64) -> MatchRe
     var best_i: i64 = 0;
     var best_d: i64 = 9;
     for i in 0..gallery.len {
-        let d = core::hamming8(query_desc, gallery[i]);
+        let d = vision_matching_core::hamming8(query_desc, gallery[i]);
         if d < best_d {
             best_d = d;
             best_i = i;
