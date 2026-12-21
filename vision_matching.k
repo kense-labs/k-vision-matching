@@ -11,12 +11,12 @@ struct MatchResult {
     best_dist: i64  = 0,
 }
 
-fn matching_diagnostic(rc: i64) -> const u8[:] {
+inline fn matching_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     return "empty gallery or invalid max_dist (0..8)";
 }
 
-fn match_pairs(query_desc: i64, gallery: const i64[:], max_dist: i64) -> MatchResult {
+inline fn match_pairs(query_desc: i64, gallery: const i64[:], max_dist: i64) -> MatchResult {
     if gallery.len < 1 || max_dist < 0 || max_dist > 8 {
         return MatchResult { ok: false, rc: 1, .. };
     }
